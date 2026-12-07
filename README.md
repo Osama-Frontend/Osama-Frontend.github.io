@@ -40,7 +40,7 @@ Built with clean, semantic **HTML5**, **CSS3**, and vanilla **JavaScript** — f
 
 ## Live Site
 
-[https://osama-frontend.github.io/portfolio/](https://osama-frontend.github.io/)
+[https://osama-frontend.github.io/portfolio/](https://osama-frontend.github.io)
 
 ## Connect
 

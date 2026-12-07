@@ -1,60 +1,49 @@
-# Personal Portfolio Website
+# Osama Hashem AbdAllah — Portfolio
 
-A modern, responsive multi-page portfolio built with plain HTML, CSS, and JavaScript. No build step — just open `index.html` or deploy the folder to any static host.
+A modern, responsive personal portfolio website for **Osama Hashem AbdAllah**, a Front-End Web Developer based in Egypt with 2 years of experience.
 
-## Pages
-
-| File | Content |
-|---|---|
-| `index.html` | Home — hero, intro, CTAs, social links |
-| `about.html` | About Me — bio + profile photo (`imgs/profile.jpeg`) |
-| `skills.html` | Skills — categorized skill cards |
-| `projects.html` | Projects — grid of project cards with GitHub links + "See More" button |
-| `contact.html` | Contact — info, WhatsApp/GitHub links, contact form |
+Built with clean, semantic **HTML5**, **CSS3**, and vanilla **JavaScript** — fast, accessible, and free of heavy frameworks.
 
 ## Features
 
-- Light / dark theme toggle (persisted in `localStorage`, respects `prefers-color-scheme`)
-- Mobile hamburger navigation
-- Active page highlighting in the navbar
-- Scroll-reveal animations on page load
-- Glowing animated "See More" button on the Projects page
-- Contact form sends via EmailJS
-- Accessible: semantic HTML, ARIA labels, focus styles, `prefers-reduced-motion` support
+- **Multi-page structure** — Home, About, Skills, Projects, and Contact
+- **Dark / light theme** — toggle with persistence across pages
+- **Fully responsive** — works on mobile, tablet, and desktop
+- **Scroll-reveal animations** and active navigation highlighting
+- **Contact form** — sends messages directly via email
+- **Bilingual CV downloads** — English and Arabic resumes
+- **Social-ready** — Open Graph and Twitter Card meta tags for rich link previews
+- **Accessible** — semantic markup, ARIA labels, keyboard navigation, and `prefers-reduced-motion` support
 
-## Images
+## Pages
 
-Place these files in the `imgs/` folder (create it if needed):
-
-| File | Used for |
+| Page | Description |
 |---|---|
-| `imgs/profile.jpeg` | About Me photo |
-| `imgs/project-qr-suite.jpeg` | QR Code Generator & Scanner Suite card |
-| `imgs/project-task-board.jpeg` | Smart Task Board card |
-| `imgs/project-password-vault.jpeg` | Secure Password Generator Vault card |
+| Home | Hero section, intro, and calls to action |
+| About | Biography, profile photo, experience, and CV downloads |
+| Skills | Core technologies, frameworks, and practices |
+| Projects | Featured projects with tech stacks and GitHub links |
+| Contact | Email, phone, WhatsApp, GitHub, and message form |
 
-Any common image format works (jpg/png/webp/jpeg). Until the files exist, the project thumbnails show the accent gradient and the profile area will be blank.
+## Tech Stack
 
-## Contact form (EmailJS)
+- **HTML5** — semantic, accessible markup
+- **CSS3** — custom properties, CSS Grid & Flexbox, fluid typography, animations
+- **JavaScript (ES6+)** — theme management, mobile navigation, scroll animations, form handling
+- **EmailJS** — client-side email delivery for the contact form
 
-The form on `contact.html` sends messages via [EmailJS](https://www.emailjs.com) directly to `osama.frontend.dev@gmail.com`. The credentials are configured in `EMAILJS_CONFIG` at the top of the contact-form section in `js/main.js` (service ID, template ID, public key).
+## Projects Featured
 
-## Run locally
+- **QR Code Generator & Scanner Suite** — generate and download QR codes, extract links
+- **Smart Task Board** — Kanban-style task tracker with drag & drop and LocalStorage persistence
+- **Secure Password Generator Vault** — customizable strong passwords with strength indicator
 
-```bash
-# Option 1: open directly
-xdg-open index.html
+## Live Site
 
-# Option 2: serve locally
-python3 -m http.server 8000
-# then visit http://localhost:8000
-```
+[https://osama-frontend.github.io/portfolio/](https://osama-frontend.github.io/portfolio/)
 
-## After deploying
+## Connect
 
-Replace `YOUR_DOMAIN.com` with your real domain/URL in the Open Graph tags inside each HTML file's `<head>` (search for `YOUR_DOMAIN`). This enables nice preview cards when your links are shared on WhatsApp, social media, etc.
-
-## Deploy
-
-Works on any static host: GitHub Pages, Netlify, Vercel, Cloudflare Pages — just upload the folder.
-# portfolio
+- **GitHub**: [github.com/Osama-Frontend](https://github.com/Osama-Frontend)
+- **WhatsApp**: [+20 120 057 0148](https://wa.me/201200570148)
+- **Email**: osama.frontend.dev@gmail.com
